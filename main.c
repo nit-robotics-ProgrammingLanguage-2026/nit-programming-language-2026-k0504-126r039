@@ -1,2 +1,18 @@
 #include <stdio.h>
-int main(void){int a;scanf("%d",&a);int f=!(a<0||(a>=10&&a<12)||a>=15);if(f==1){printf("OK");}else{printf("NG");}return 0;}
+int main(void){
+    int input_num;
+    int n;
+
+    scanf("%d",&input_num);
+
+    is_ok=(input_num>=0&&input_num<=9)||(input_num>=12&&input_num<=14);
+    
+    if(n){
+        printf("OK");
+    }
+    else{
+        printf("NG");
+    }
+    return 0;
+}
+
